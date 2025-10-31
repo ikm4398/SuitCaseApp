@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Home">
+        <menu>
+            <item
+                android:id="@+id/menuProductCategory"
+                android:icon="@drawable/icons8_diversity_24"
+                android:title="Product Category"
+
+                />
+            <item
+                android:id="@+id/menuProduct"
+                android:icon="@drawable/icons8_product_50"
+                android:title="Manage Product" />
+        </menu>
+    </item>
+    <item android:title="User Setting">
+        <menu>
+            <item
+                android:id="@+id/menuUser"
+                android:icon="@drawable/ic_setting"
+                android:title="User Profile" />
+        </menu>
+    </item>
+
+    <item android:title="Logout">
+        <menu>
+            <item
+                android:id="@+id/menuLogout"
+                android:icon="@drawable/ic_logout"
+                android:title="Logout"/>
+        </menu>
+    </item>
+</menu>

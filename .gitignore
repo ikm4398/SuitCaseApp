@@ -1,0 +1,76 @@
+# ----------------------------
+# Gradle
+# ----------------------------
+.gradle/
+build/
+**/build/
+
+# Gradle Wrapper
+gradle/wrapper/gradle-wrapper.jar
+
+# ----------------------------
+# Local configuration
+# ----------------------------
+local.properties
+*.iml
+*.hprof
+
+# ----------------------------
+# Android Studio / IntelliJ
+# ----------------------------
+.idea/
+*.iws
+*.ipr
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/gradle.xml
+/.idea/dictionaries
+/.idea/vcs.xml
+/.idea/runConfigurations/
+*.log
+
+# ----------------------------
+# Captures / Media
+# ----------------------------
+/captures
+*.png
+*.jpg
+*.mp4
+
+# ----------------------------
+# OS Files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# NDK / Native
+# ----------------------------
+.externalNativeBuild/
+.cxx/
+
+# ----------------------------
+# Backup / Temporary
+# ----------------------------
+*.tmp
+*.bak
+
+# ----------------------------
+# Kotlin / Java
+# ----------------------------
+*.class
+*.jar
+*.dex
+*.apk
+*.ap_  
+
+# ----------------------------
+# Misc
+# ----------------------------
+*.keystore
+*.jks
+*.orig

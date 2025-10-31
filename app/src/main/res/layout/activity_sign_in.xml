@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Activity.SignInActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="200dp"
+            android:layout_height="150dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/applogo"
+            android:contentDescription="App Logo"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtViewSignIn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:fontFamily="@font/fanwoodtext_regular"
+            android:text="Sign In"
+            android:textColor="@color/black"
+            android:textSize="36sp"
+            app:layout_constraintEnd_toEndOf="@+id/imageView"
+            app:layout_constraintStart_toStartOf="@+id/imageView"
+            app:layout_constraintTop_toBottomOf="@+id/imageView" />
+
+        <EditText
+            android:id="@+id/txtEmail1"
+            android:layout_width="350dp"
+            android:layout_height="51dp"
+            android:layout_marginTop="30dp"
+            android:autofillHints=""
+            android:background="@drawable/edit_text_shape"
+            android:drawableStart="@drawable/email_24"
+            android:drawablePadding="10dp"
+            android:elevation="10dp"
+            android:fontFamily="@font/fanwoodtext_regular"
+            android:hint="Email Address"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:paddingStart="5dp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/txtViewSignIn"
+            app:layout_constraintHorizontal_bias="0.504"
+            app:layout_constraintStart_toStartOf="@+id/txtViewSignIn"
+            app:layout_constraintTop_toBottomOf="@+id/txtViewSignIn"
+            tools:ignore="RtlSymmetry" />
+
+        <CheckBox
+            android:id="@+id/ckbRememberMe"
+            android:layout_width="146dp"
+            android:layout_height="50dp"
+            android:fontFamily="@font/fanwoodtext_regular"
+            android:text="Remember Me"
+            android:textAllCaps="false"
+            android:textColor="@color/black"
+            android:textSize="18dp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/txtEmail1"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/txtEmail1"
+            app:layout_constraintTop_toBottomOf="@+id/txtEmail1" />
+
+        <EditText
+            android:id="@+id/txtPassword"
+            android:layout_width="350dp"
+            android:layout_height="51dp"
+            android:layout_marginTop="60dp"
+            android:autofillHints=""
+            android:background="@drawable/edit_text_shape"
+            android:drawableStart="@drawable/lock_24"
+            android:drawablePadding="10dp"
+            android:elevation="10dp"
+            android:fontFamily="@font/fanwoodtext_regular"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:paddingStart="5dp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/txtEmail1"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/ckbRememberMe"
+            app:layout_constraintTop_toBottomOf="@+id/txtEmail1"
+            tools:ignore="RtlSymmetry" />
+
+        <CheckBox
+            android:id="@+id/ckbShowPassword"
+            android:layout_width="145dp"
+            android:layout_height="50dp"
+            android:fontFamily="@font/fanwoodtext_regular"
+            android:text="Show Password"
+            android:textAllCaps="false"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/txtPassword"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/txtPassword"
+            app:layout_constraintTop_toBottomOf="@+id/txtPassword" />
+
+        <TextView
+            android:id="@+id/txtBox1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:fontFamily="@font/fanwoodtext_regular"
+            android:text="Don't have an account?"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            app:layout_constraintEnd_toEndOf="@+id/btnSignIn"
+            app:layout_constraintStart_toStartOf="@+id/btnSignIn"
+            app:layout_constraintTop_toBottomOf="@+id/btnSignIn" />
+
+        <Button
+            android:id="@+id/btnSignIn"
+            android:layout_width="310dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="100dp"
+            android:background="@drawable/rounded_button"
+            android:fontFamily="@font/fanwoodtext_regular"
+            android:text="Sign In"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/txtPassword"
+            app:layout_constraintStart_toStartOf="@+id/ckbShowPassword"
+            app:layout_constraintTop_toBottomOf="@+id/txtPassword" />
+
+        <TextView
+            android:id="@+id/txtGotoCreateAccount"
+            android:layout_width="182dp"
+            android:layout_height="29dp"
+            android:fontFamily="@font/fanwoodtext_regular"
+            android:text="Click here to Sign Up"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/txtBox1"
+            app:layout_constraintStart_toStartOf="@+id/txtBox1"
+            app:layout_constraintTop_toBottomOf="@+id/txtBox1"
+            app:layout_constraintVertical_bias="0.0"
+            tools:ignore="TextSizeCheck" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

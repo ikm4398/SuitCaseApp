@@ -1,0 +1,17 @@
+<resources>
+
+    <string name="CloseDrawer">Close navigation drawer</string>
+    <string name="OpenDrawer">Open navigation drawer</string>
+    <string name="welcome">Welcome To SuitCase App</string>
+    <string name="appName">SuitCase App</string>
+    <string name="developer_name">Design By: Indra Kumar Mehta</string>
+    <string name="app_heading">Pack Like a Pro: Your Ultimate Travel Checklist</string>
+
+    <style name="TextViewLargeExtraRegularCommon">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:fontFamily">@font/allan</item>
+    </style>
+
+    <style name="CardViewCommonMaterialItem"></style>
+
+</resources>
